@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <section id="start-screen" class="screen">
+      <h1>Quiz App</h1>
+      <p>Test your knowledge with a quick trivia quiz. Score 60% or higher to pass.</p>
+      <button id="start-btn">Start Quiz</button>
+      <p id="load-error" class="error hidden"></p>
+    </section>
+
+    <section id="quiz-screen" class="screen hidden">
+      <div class="quiz-header">
+        <span id="question-count"></span>
+        <span id="timer">00:00</span>
+      </div>
+      <h2 id="question-text"></h2>
+      <div id="answers" class="answers"></div>
+    </section>
+
+    <section id="results-screen" class="screen hidden">
+      <h1 id="result-title"></h1>
+      <p id="result-summary"></p>
+      <ul class="result-details">
+        <li>Time elapsed: <span id="result-time"></span></li>
+        <li>Correct answers: <span id="result-score"></span></li>
+      </ul>
+      <button id="restart-btn">Try Again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
